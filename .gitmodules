@@ -6,3 +6,7 @@
 	path = src/server/service
 	url = ../project-iaa-service.git
 	branch = master
+[submodule "src/server/advert"]
+	path = src/server/advert
+	url = ../project-advert-server.git
+	branch = main
