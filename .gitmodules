@@ -10,3 +10,35 @@
 	path = src/server/advert
 	url = ../project-advert-server.git
 	branch = main
+[submodule "src/android/android-emu-baidu"]
+	path = src/android/android-emu-baidu
+	url = ../android-emu-baidu.git
+	branch = master
+[submodule "src/android/android-emu-crawler"]
+	path = src/android/android-emu-crawler
+	url = ../android-emu-crawler.git
+	branch = main
+[submodule "src/android/android-emu-iaa"]
+	path = src/android/android-emu-iaa
+	url = ../android-emu-iaa.git
+	branch = main
+[submodule "src/android/android-emu-hooker"]
+	path = src/android/android-emu-hooker
+	url = ../android-emu-hooker.git
+	branch = main
+[submodule "src/android/android-emu-apm"]
+	path = src/android/android-emu-apm
+	url = ../android-emu-apm.git
+	branch = main
+[submodule "src/android/android-script-mocker"]
+	path = src/android/android-script-mocker
+	url = ../android-script-mocker.git
+	branch = main
+[submodule "src/android/android-script-tasker"]
+	path = src/android/android-script-tasker
+	url = ../android-script-tasker.git
+	branch = main
+[submodule "src/android/android-script-automate"]
+	path = src/android/android-script-automate
+	url = ../android-script-automate.git
+	branch = main
