@@ -1,0 +1,8 @@
+[submodule "src/server/platform"]
+	path = src/server/platform
+	url = ../project-iaa-platform.git
+	branch = master
+[submodule "src/server/service"]
+	path = src/server/service
+	url = ../project-iaa-service.git
+	branch = master
