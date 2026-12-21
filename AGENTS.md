@@ -10,7 +10,7 @@ Existing repository-specific review, delegation, validation, delivery, and devic
 
 ### Issue tracker
 
-Issues and specs use GitHub Issues in `ceenads/project-iaa-release`. Before issue or spec operations, read `docs/agents/issue-tracker.md`.
+Issues and specs use GitHub Issues in `ceenads/project-iaa`. Before issue or spec operations, read `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 

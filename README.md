@@ -1,8 +1,8 @@
-# project-iaa-release
+# project-iaa
 
 Public release assets for ceenads projects.
 
-Setup page: https://ceenads.github.io/project-iaa-release/setup/
+Setup page: https://ceenads.github.io/project-iaa/setup/
 
 ## Private submodules
 

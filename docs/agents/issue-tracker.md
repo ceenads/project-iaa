@@ -1,8 +1,8 @@
 # Issue tracker: GitHub
 
-Issues and specs for this repo live in [ceenads/project-iaa-release GitHub Issues](https://github.com/ceenads/project-iaa-release/issues). Use the `gh` CLI for all operations.
+Issues and specs for this repo live in [ceenads/project-iaa GitHub Issues](https://github.com/ceenads/project-iaa/issues). Use the `gh` CLI for all operations.
 
-Run commands from this clone. When running elsewhere, explicitly pass `--repo ceenads/project-iaa-release`.
+Run commands from this clone. When running elsewhere, explicitly pass `--repo ceenads/project-iaa`.
 
 ## Conventions
 
