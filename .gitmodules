@@ -42,3 +42,7 @@
 	path = src/android/android-script-automate
 	url = ../android-script-automate.git
 	branch = main
+[submodule "src/android/android-emu-vbbox"]
+	path = src/android/android-emu-vbbox
+	url = ../android-emu-vbbox.git
+	branch = master
